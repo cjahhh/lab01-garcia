@@ -1,1 +1,1 @@
-Git is a vrsion control tool
+Git is a version control tool
